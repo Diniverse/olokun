@@ -4,7 +4,7 @@
 
 > Built in the open as part of a Mozilla Foundation 2027 Fellowship application (Embedded track, hosted by LAS Art Foundation). This is prototype **v0**.
 
-**Live site:** _(GitHub Pages URL, added on first deploy)_
+**Live site:** https://diniverse.github.io/olokun/ · **Repo:** https://github.com/Diniverse/olokun
 
 ## Concept
 
