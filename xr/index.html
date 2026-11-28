@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>XR (coming) · Olokun</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='8' r='6.5' fill='none' stroke='%231d1f21' stroke-width='1.5'/%3E%3Cpath d='M3 9.5c1.7-1.3 3.3 1.3 5 0s3.3 1.3 5 0' fill='none' stroke='%231d1f21' stroke-width='1.3'/%3E%3C/svg%3E">
+</head>
+<body>
+  <header class="site-header">
+    <p class="brand"><a href="../">Olokun</a></p>
+    <nav aria-label="Main">
+      <a href="../" data-i18n="nav.map">Map</a>
+      <a href="../about/" data-i18n="nav.about">About &amp; method</a>
+      <a href="./" aria-current="page" data-i18n="nav.xr">XR</a>
+    </nav>
+  </header>
+  <main class="prose">
+    <h1>Coming: step into the shoreline at true scale</h1>
+    <div class="pending-capture" role="img" aria-label="Empty placeholder: not built yet">
+      <div><strong>Not built yet</strong>Quest 3 browser (WebXR)</div>
+    </div>
+    <p>This route is reserved for a WebXR view, to be opened in the Quest 3 browser. You will stand on the Oreta shoreline at 1:1 scale, inside a single 10 m Sentinel-2 pixel and a 30 m Landsat pixel, with the observers' blind spots around you.</p>
+    <p class="note">Nothing here is simulated. It depends on a shoreline capture made on site, with residents' consent.</p>
+    <p><a href="../">Back to the map</a></p>
+  </main>
+  <script type="module">
+    import { loadI18n, applyStatic } from '../js/i18n.js';
+    await loadI18n('../'); applyStatic();
+  </script>
+</body>
+</html>
