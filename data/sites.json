@@ -1,0 +1,18 @@
+{
+  "_readme": "Sites observed by Olokun. Oreta is the first. To add a site, copy the object and change the values. Coordinates come from OpenStreetMap; say where they came from.",
+  "sites": [
+    {
+      "id": "oreta",
+      "name": "Oreta",
+      "name_key": "place.oreta",
+      "context": "Igbogbo, Ikorodu, Lagos Lagoon, Nigeria",
+      "context_keys": ["place.igbogbo", "place.ikorodu", "place.lagos_lagoon", "place.nigeria"],
+      "lat": 6.5322872,
+      "lon": 3.5230461,
+      "zoom": 15,
+      "coordinate_source": "OpenStreetMap node 501393368 (place=village), via Nominatim, looked up 2026-11-28, confirmed by Noah Misan Okwudini.",
+      "coordinate_source_url": "https://www.openstreetmap.org/node/501393368",
+      "coordinate_caveat": "This is the point OpenStreetMap uses for the village. It is not a surveyed shoreline position and not a boundary."
+    }
+  ]
+}

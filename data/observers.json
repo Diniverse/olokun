@@ -1,0 +1,103 @@
+{
+  "_readme": "Observers: the ways Oreta's waters are 'seen'. Each item has exactly one tag. Certainty is one of: high, medium, low, unknown. 'misses' says what this observer cannot see. Source ids refer to data/sources.json.",
+  "tags": [
+    { "id": "measured", "label": "Measured", "label_key": "tag.measured", "blurb": "Satellite and instrument data.", "colour": "#2b5d8a" },
+    { "id": "bio-indicator", "label": "Bio-indicator", "label_key": "tag.bio-indicator", "blurb": "Other species as signals of the water's condition.", "colour": "#3b7a4b" },
+    { "id": "situated", "label": "Situated", "label_key": "tag.situated", "blurb": "Residents' own knowledge of the water.", "colour": "#99591c", "empty_text": "To be gathered with Oreta residents, with consent." },
+    { "id": "cosmology", "label": "Cosmology", "label_key": "tag.cosmology", "blurb": "Cosmological and ritual knowledge of the water.", "colour": "#6b4a94", "empty_text": "To be gathered with Oreta residents, with consent." },
+    { "id": "speculation", "label": "Speculation", "label_key": "tag.speculation", "blurb": "Proposals and what-ifs: things that could be observed differently.", "colour": "#8c3a5e" }
+  ],
+  "items": [
+    {
+      "id": "s2-msi",
+      "site": "oreta",
+      "tag": "measured",
+      "title": "Sentinel-2 optical imagery",
+      "summary": "Reflected sunlight in 13 spectral bands, revisiting about every 5 days. It sees the colour of the water surface, shoreline change, vegetation and sediment plumes near the surface.",
+      "misses": "Anything below the surface. In turbid lagoon water, light does not reach the bed, so it can't see lagoon bed depth or dredging pits. Clouds in the rainy season block it entirely.",
+      "source": "sentinel2",
+      "date": "2015 to present",
+      "resolution": "10 m (visible and near-infrared bands); 20 m and 60 m for other bands",
+      "certainty": "high",
+      "certainty_note": "High for surface reflectance. Unknown for anything under water."
+    },
+    {
+      "id": "landsat-oli",
+      "site": "oreta",
+      "tag": "measured",
+      "title": "Landsat 8 and 9 optical imagery",
+      "summary": "The longest-running civilian Earth record (Landsat since 1972). It is useful for long-term shoreline and land-cover change.",
+      "misses": "The same as Sentinel-2, but coarser. A canoe, a dredge pipe or a small jetty is smaller than one pixel.",
+      "source": "landsat",
+      "date": "2013 to present (earlier Landsat missions since 1972)",
+      "resolution": "30 m multispectral; 15 m panchromatic",
+      "certainty": "high",
+      "certainty_note": "High for surface reflectance at 30 m. Unknown below the surface."
+    },
+    {
+      "id": "eox-2016",
+      "site": "oreta",
+      "tag": "measured",
+      "title": "Cloudless mosaic, 2016 (the base map)",
+      "summary": "The image on this map is not one photograph. EOX stitched many Sentinel-2 scenes from 2016 together and kept the cloud-free pixels. This already involves interpretation: it shows a year with no clouds that never existed.",
+      "misses": "Time. You can't tell which day any pixel shows, or what changed within the year.",
+      "source": "eox2016",
+      "date": "2016 (composite)",
+      "resolution": "10 m",
+      "certainty": "medium",
+      "certainty_note": "The pixels are measured. The compositing choices are EOX's."
+    },
+    {
+      "id": "eox-2024",
+      "site": "oreta",
+      "tag": "measured",
+      "title": "Cloudless mosaic, 2024",
+      "summary": "The same method for 2024. Switch between 2016 and 2024 to compare what changed on the surface in eight years.",
+      "misses": "The same as the 2016 mosaic. Any change below the surface stays invisible.",
+      "source": "eox2024",
+      "date": "2024 (composite)",
+      "resolution": "10 m",
+      "certainty": "medium",
+      "certainty_note": "The pixels are measured. The compositing choices are EOX's."
+    },
+    {
+      "id": "benthos-2010",
+      "site": "oreta",
+      "tag": "bio-indicator",
+      "title": "Bottom-dwelling invertebrates at Oreta (station D), 2010",
+      "summary": "Researchers sampled lagoon-bed sediments at four stations: Ikorodu port, Ibese, Ofin and Oreta. They used the animals living there as signals of water quality. Oreta had 8 of the 10 taxa found, and 11% of all individuals. Across the study the dominant taxa were the snail Pachymelania aurita, the clam Aloidis trigona and the snail Neritina glabrata. Sediment was mostly muddy sand.",
+      "misses": "Anything after 2010. The exact station position is given in the paper, not here. It is one study over six months.",
+      "source": "balogun2011",
+      "date": "April to September 2010 (published 2011)",
+      "resolution": "Point samples at one station; the marker sits near the OSM village point, not at the station",
+      "certainty": "medium",
+      "certainty_note": "Medium for 2010 conditions (peer-reviewed, one season). Unknown for today."
+    },
+    {
+      "id": "spec-canoe-sounder",
+      "site": "oreta",
+      "tag": "speculation",
+      "title": "A depth sounder on a fisher's canoe",
+      "summary": "A low-cost echo sounder with GPS, carried on routine fishing trips, could record lagoon bed depth along the routes fishers already travel. Repeated over months, this would show where the bed is changing. Satellites cannot see this. Fishers would run it, own it and control it, if they want to.",
+      "misses": "It doesn't exist yet. Whether residents want this, and on what terms, is unknown.",
+      "source": null,
+      "date": "Proposed for the 2027 fellowship",
+      "resolution": "About 1 m along each track (indicative, not yet tested)",
+      "certainty": "unknown",
+      "certainty_note": "A proposal, not a measurement."
+    },
+    {
+      "id": "spec-resample-benthos",
+      "site": "oreta",
+      "tag": "speculation",
+      "title": "Return to station D",
+      "summary": "Repeat the 2010 bottom-sediment sampling at Oreta with the same method. Pair it with the depth sounder, so that animal signals and depth change can be read together.",
+      "misses": "No partner lab or permit yet.",
+      "source": "balogun2011",
+      "date": "Proposed",
+      "resolution": "Point samples (as in 2010)",
+      "certainty": "unknown",
+      "certainty_note": "A proposal, not a measurement."
+    }
+  ]
+}

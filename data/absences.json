@@ -1,0 +1,56 @@
+{
+  "_readme": "What is not measured. An absence is a finding, not an error. 'status' says what we know about the gap. Map markers for absences are schematic: they mark the site, not a precise spot.",
+  "absences": [
+    {
+      "id": "dredging",
+      "site": "oreta",
+      "title": "Dredging volumes and operators",
+      "title_key": "absence.dredging",
+      "what": "How much sand is taken, by whom, from where, and how the lagoon bed changes as a result.",
+      "status": "The state itself says this data is missing. In May 2026 the Lagos Commissioner for Waterfront Infrastructure Development said developers pump sand from Ikorodu up to 10 to 12 km to Lekki-Ajah. He called for data on how many operators there are, daily volumes and remaining deposits.",
+      "scope_note": "Dredging is reported in Ikorodu. The local situation at Oreta is to be confirmed with residents.",
+      "why_invisible": "Dredging happens below the surface, where optical satellites can't see.",
+      "sources": ["leadership2026", "vanguard2026", "radionigeria2026"]
+    },
+    {
+      "id": "species-after-2010",
+      "site": "oreta",
+      "title": "Species records at Oreta after 2010",
+      "title_key": "absence.species",
+      "what": "Any survey of the animals and plants in Oreta's waters since the 2010 study.",
+      "status": "We have not found one. That may be a gap in our search rather than in the world. Pointers are welcome.",
+      "why_invisible": "Field surveys are rare, short and expensive. Results sit in papers rather than open datasets.",
+      "sources": ["balogun2011"]
+    },
+    {
+      "id": "bathymetry",
+      "site": "oreta",
+      "title": "Lagoon bed depth over time",
+      "title_key": "absence.bathymetry",
+      "what": "Repeated measurements of water depth (bathymetry) along the Oreta shoreline.",
+      "status": "No public, repeated depth survey for this stretch has been found.",
+      "why_invisible": "Turbid water blocks light, so optical satellites can't measure the bed. Survey vessels are costly.",
+      "sources": []
+    },
+    {
+      "id": "catch",
+      "site": "oreta",
+      "title": "Fishers' catch records",
+      "title_key": "absence.catch",
+      "what": "What is caught, where, how much, and how this has changed.",
+      "status": "No public records found. Fishers may keep their own knowledge and records, which would be theirs to share or not.",
+      "why_invisible": "This is not a dataset anyone has been asked to keep, or has been funded to keep.",
+      "sources": []
+    },
+    {
+      "id": "residents",
+      "site": "oreta",
+      "title": "Residents' own accounts",
+      "title_key": "absence.residents",
+      "what": "How people at Oreta describe their water, its changes, and what matters to them.",
+      "status": "Not gathered. This observatory will not invent or paraphrase them. They are to be gathered with residents, with consent, during the fellowship.",
+      "why_invisible": "Decision-making systems don't usually treat this as data.",
+      "sources": []
+    }
+  ]
+}
